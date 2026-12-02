@@ -13,8 +13,9 @@ lead: Where to find the source, the hardware, the documentation, and those who h
 
 ## Supporters
 
-- [EasyEDA](https://easyeda.com): PCB design tools. Thank you for your support.
-- [OSHWLab](https://oshwlab.com/): open hardware community. Thank you for your support.
+- [EasyEDA](https://easyeda.com): PCB design tools.
+- [OSHWLab](https://oshwlab.com/): open hardware community.
+- [EPSRC pro2 network+](https://prosquared.org), grant number EP/W020564/1.
 
 ## Contact
 
