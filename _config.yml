@@ -35,9 +35,19 @@ feed:
 paginate: 6
 paginate_path: /log/page:num/
 
+# cartridges: one file per cartridge in _cartridges/, each gets its own page
+# at /cartridges/<file name>/ (stable, so QR codes on cartridges can link to it).
+# Only those with `listed: true` appear on the /cartridges/ overview.
+collections:
+  cartridges:
+    output: true
+    permalink: /cartridges/:name/
+
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
+  - scope: { path: "", type: cartridges }
+    values: { layout: cartridge, prose: true }
   - scope: { path: "" }
     values: { layout: page }
 

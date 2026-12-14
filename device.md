@@ -54,7 +54,7 @@ There are two chips at the heart of kidDo. The RP2350B is the CPU: it runs the a
 
 The RP2350 has no flash memory of its own and runs its firmware from an external chip over QSPI. kidDo turns this cost-saving limitation into one of its best features: the firmware flash memory does not live inside the device, but on a cartridge that can be swapped and shared, like their namesakes from the handheld gaming consoles of the 90s.
 
-Each cartridge also gets 10 extra GPIO pins connected to the GPIO/HSTX/ADC peripherals of the CPU. This allows the cartridge to carry extra hardware that extends the basic device functionality into almost anything: WiFi, NRF radio and [Jacdac]({{ '/log/2026/08/jacdac/' | relative_url }}) cartridges already exist, while many more are planned. A cartridge can draw up to 500 mA, which allows for surprisingly powerful wireless solutions.
+Each cartridge also gets 10 extra GPIO pins connected to the GPIO/HSTX/ADC peripherals of the CPU. This allows the cartridge to carry extra hardware that extends the basic device functionality into almost anything: WiFi, NRF radio and [Jacdac]({{ '/log/2026/08/jacdac/' | relative_url }}) cartridges already exist, while many more are planned. A cartridge can draw up to 500 mA, which allows for surprisingly powerful wireless solutions. The [cartridges page]({{ '/cartridges/' | relative_url }}) describes the cartridges in detail.
 
 <div class="gallery">
     {% include placeholder.html label="Basic cartridge, just the flash chip" src="/assets/img/device/cartridge-basic.webp" %}

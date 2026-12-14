@@ -1,0 +1,7 @@
+{% assign cart = include.cart %}
+{% assign cart_img = nil %}{% if cart.back %}{% assign cart_img = site.static_files | where: "path", cart.back | first %}{% endif %}
+<article class="paper log-entry">
+    {% if cart_img %}<a class="paper-thumb cart-thumb" href="{{ cart.url | relative_url }}" tabindex="-1"><img src="{{ cart.back | relative_url }}" alt="" loading="lazy"></a>{% endif %}
+    <h2><a href="{{ cart.url | relative_url }}">{{ cart.title }}</a></h2>
+    <p>{{ cart.summary }}</p>
+</article>
